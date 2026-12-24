@@ -1,0 +1,14 @@
+{
+  "switch": [
+    {"user": "What is an equity?", "assistant": "An equity share represents a small ownership stake in a company."},
+    {"user": "What are the risks?", "assistant": "The share price can fall when the company performs poorly."},
+    {"user": "What is a mutual fund?", "assistant": "A mutual fund pools money from different investors to buy a portfolio of investments."},
+    {"user": "What are the risks?", "assistant": "The fund can lose value if the investments it holds decline."}
+  ],
+  "recover": [
+    {"user": "What are the risks?", "assistant": "Do you mean the risks of equities or of mutual funds?"},
+    {"user": "What is a mutual fund?", "assistant": "Investors pool their money in a fund that buys a collection of assets."},
+    {"user": "Can you forecast tomorrow's weather?", "assistant": "I can't forecast the weather. I can explain investing terms."},
+    {"user": "What are the risks?", "assistant": "A drop in the value of the portfolio's holdings can cause the fund to fall in value."}
+  ]
+}

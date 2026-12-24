@@ -189,6 +189,7 @@ For more information see the [Robot Framework User Guide](https://robotframework
     * [Recipe 17.2 - Working With Test Data Factories](src/section_17/recipe172_test_data_factories.robot)
 18. Working With Resource Files
     * [Recipe 18.1 - Working With Resource Files](src/section_18/recipe181_working_with_resource_files.robot)
+    * [Recipe 18.2 - Testing Multi-Turn Chatbot Conversations](src/section_18/recipe182_chatbot_conversation_testing.robot)
 19. Case Studies
     * [Case Study 01 - Regression Testing Gerald Ford International Airport (GFIA) Parking Lot Calculation Tool](src/section_19/casestudy_01/README.md)
     * [Case Study 02 - Transcoding video library to a contemporary format suitable for all play back devices, e.g. mp4 or mkv](src/section_19/casestudy_02/README.md)
